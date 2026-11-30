@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "title": "Türkiye Darphane Ziynet ve Ayar (Milyem) Standartları",
+    "ounceToGram": 31.1034768,
+    "source": "https://piyasanomi.com/hakkimizda",
+    "license": "MIT"
+  },
+  "purities": [
+    { "karat": 24, "name": "Has Altın (Çekili / Kesme)", "fineness": 999.9, "pureRatio": 0.9999 },
+    { "karat": 24, "name": "Paketli 24 Ayar Gram Altın", "fineness": 995.0, "pureRatio": 0.995 },
+    { "karat": 22, "name": "22 Ayar (Ziynet / Bilezik)", "fineness": 916.0, "pureRatio": 0.916 },
+    { "karat": 18, "name": "18 Ayar Takı Altını", "fineness": 750.0, "pureRatio": 0.75 },
+    { "karat": 14, "name": "14 Ayar Takı Altını", "fineness": 585.0, "pureRatio": 0.585 },
+    { "karat": 8, "name": "8 Ayar Takı Altını", "fineness": 333.0, "pureRatio": 0.333 }
+  ],
+  "darphaneCoins": [
+    {
+      "id": "ceyrek-altin",
+      "name": "Çeyrek Altın (Ziynet)",
+      "karat": 22,
+      "fineness": 916,
+      "grossGrams": 1.754,
+      "pureGoldGrams": 1.6065,
+      "diameterMm": 18,
+      "referenceUrl": "https://piyasanomi.com/ceyrek-altin-fiyati"
+    },
+    {
+      "id": "yarim-altin",
+      "name": "Yarım Altın (Ziynet)",
+      "karat": 22,
+      "fineness": 916,
+      "grossGrams": 3.508,
+      "pureGoldGrams": 3.213,
+      "diameterMm": 22,
+      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#ceyrek-yarim-tam-altin"
+    },
+    {
+      "id": "tam-altin",
+      "name": "Tam Altın (Ziynet Lirası)",
+      "karat": 22,
+      "fineness": 916,
+      "grossGrams": 7.016,
+      "pureGoldGrams": 6.426,
+      "diameterMm": 30,
+      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#ceyrek-yarim-tam-altin"
+    },
+    {
+      "id": "cumhuriyet-altini",
+      "name": "Cumhuriyet Altını (Ata Lira)",
+      "karat": 22,
+      "fineness": 916,
+      "grossGrams": 7.216,
+      "pureGoldGrams": 6.61,
+      "diameterMm": 22,
+      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#cumhuriyet-ata-resat"
+    },
+    {
+      "id": "gremse-altin",
+      "name": "Gremse Altın (2,5'luk Ziynet)",
+      "karat": 22,
+      "fineness": 916,
+      "grossGrams": 17.54,
+      "pureGoldGrams": 16.065,
+      "diameterMm": 38,
+      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#cumhuriyet-ata-resat"
+    },
+    {
+      "id": "resat-altin",
+      "name": "Reşat / Hamit Altını",
+      "karat": 22,
+      "fineness": 916,
+      "grossGrams": 7.2,
+      "pureGoldGrams": 6.5952,
+      "diameterMm": 22,
+      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#cumhuriyet-ata-resat"
+    }
+  ]
+}
