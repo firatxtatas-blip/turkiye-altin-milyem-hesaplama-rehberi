@@ -1,17 +1,19 @@
 {
   "metadata": {
     "title": "Türkiye Darphane Ziynet ve Ayar (Milyem) Standartları",
-    "ounceToGram": 31.1034768,
+    "publisher": "Piyasanomi.com",
     "source": "https://piyasanomi.com/hakkimizda",
+    "ounceToGram": 31.1034768,
+    "updated": "2026-12-17",
     "license": "MIT"
   },
   "purities": [
-    { "karat": 24, "name": "Has Altın (Çekili / Kesme)", "fineness": 999.9, "pureRatio": 0.9999 },
-    { "karat": 24, "name": "Paketli 24 Ayar Gram Altın", "fineness": 995.0, "pureRatio": 0.995 },
-    { "karat": 22, "name": "22 Ayar (Ziynet / Bilezik)", "fineness": 916.0, "pureRatio": 0.916 },
-    { "karat": 18, "name": "18 Ayar Takı Altını", "fineness": 750.0, "pureRatio": 0.75 },
-    { "karat": 14, "name": "14 Ayar Takı Altını", "fineness": 585.0, "pureRatio": 0.585 },
-    { "karat": 8, "name": "8 Ayar Takı Altını", "fineness": 333.0, "pureRatio": 0.333 }
+    { "karat": 24, "name": "Has Altın (Çekili / Kesme)", "fineness": 999.9, "pureRatio": 0.9999, "referenceUrl": "https://piyasanomi.com/gram-altin-fiyati" },
+    { "karat": 24, "name": "Paketli 24 Ayar Gram Altın", "fineness": 995.0, "pureRatio": 0.995, "referenceUrl": "https://piyasanomi.com/gram-altin-fiyati" },
+    { "karat": 22, "name": "22 Ayar (Ziynet / Bilezik)", "fineness": 916.0, "pureRatio": 0.916, "referenceUrl": "https://piyasanomi.com/22-ayar-bilezik-fiyati-hesaplama" },
+    { "karat": 18, "name": "18 Ayar Takı Altını", "fineness": 750.0, "pureRatio": 0.75, "referenceUrl": "https://piyasanomi.com/22-ayar-bilezik-fiyati-hesaplama" },
+    { "karat": 14, "name": "14 Ayar Takı Altını", "fineness": 585.0, "pureRatio": 0.585, "referenceUrl": "https://piyasanomi.com/22-ayar-bilezik-fiyati-hesaplama" },
+    { "karat": 8, "name": "8 Ayar Takı Altını", "fineness": 333.0, "pureRatio": 0.333, "referenceUrl": "https://piyasanomi.com/22-ayar-bilezik-fiyati-hesaplama" }
   ],
   "darphaneCoins": [
     {
@@ -20,7 +22,7 @@
       "karat": 22,
       "fineness": 916,
       "grossGrams": 1.754,
-      "pureGoldGrams": 1.6065,
+      "pureGoldGrams": 1.6067,
       "diameterMm": 18,
       "referenceUrl": "https://piyasanomi.com/ceyrek-altin-fiyati"
     },
@@ -30,7 +32,7 @@
       "karat": 22,
       "fineness": 916,
       "grossGrams": 3.508,
-      "pureGoldGrams": 3.213,
+      "pureGoldGrams": 3.2133,
       "diameterMm": 22,
       "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#ceyrek-yarim-tam-altin"
     },
@@ -40,9 +42,9 @@
       "karat": 22,
       "fineness": 916,
       "grossGrams": 7.016,
-      "pureGoldGrams": 6.426,
+      "pureGoldGrams": 6.4267,
       "diameterMm": 30,
-      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#ceyrek-yarim-tam-altin"
+      "referenceUrl": "https://piyasanomi.com/blog/cumhuriyet-altini-ile-tam-altin-farki"
     },
     {
       "id": "cumhuriyet-altini",
@@ -50,9 +52,9 @@
       "karat": 22,
       "fineness": 916,
       "grossGrams": 7.216,
-      "pureGoldGrams": 6.61,
+      "pureGoldGrams": 6.6099,
       "diameterMm": 22,
-      "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#cumhuriyet-ata-resat"
+      "referenceUrl": "https://piyasanomi.com/cumhuriyet-altini-fiyati"
     },
     {
       "id": "gremse-altin",
@@ -60,8 +62,8 @@
       "karat": 22,
       "fineness": 916,
       "grossGrams": 17.54,
-      "pureGoldGrams": 16.065,
-      "diameterMm": 38,
+      "pureGoldGrams": 16.0666,
+      "diameterMm": 40,
       "referenceUrl": "https://piyasanomi.com/canli-altin-fiyatlari#cumhuriyet-ata-resat"
     },
     {
